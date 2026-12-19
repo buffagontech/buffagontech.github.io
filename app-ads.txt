@@ -654,3 +654,4 @@ lunamedia.io, 464b5a3a-b155-4f05-8953-9f6cd192d932, RESELLER, 524ecb396915caaf
 pubmatic.com, 160493, RESELLER, 5d62403b186f2ace
 rubiconproject.com, 24170, RESELLER, 0bfd66d529a55807
 adsbea.com,17,RESELLER
+liftoff.ai, 68d40e201f9402a230fd2742, DIRECT, c107d686becd2d77
